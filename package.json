@@ -2,10 +2,13 @@
   "name": "app",
   "private": true,
   "devDependencies": {
-    "esbuild": "^0.25.10"
+    "@types/node": "^24.7.1",
+    "esbuild": "^0.25.10",
+    "typescript": "^5.9.3"
   },
   "scripts": {
-    "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets"
+    "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets",
+    "type-check": "tsc --noEmit"
   },
   "dependencies": {
     "@hotwired/stimulus": "^3.2.2",
