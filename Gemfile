@@ -31,6 +31,12 @@ gem "solid_cable"
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
+# Sorbet runtime for type checking [https://sorbet.org/]
+gem "sorbet-runtime"
+
+# Sorbet Rails integration [https://github.com/chanzuckerberg/sorbet-rails]
+gem "sorbet-rails"
+
 # Deploy this application anywhere as a Docker container [https://kamal-deploy.org]
 gem "kamal", require: false
 
@@ -49,6 +55,10 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+
+  # Sorbet static type checker [https://sorbet.org/]
+  gem "sorbet", require: false
+  gem "tapioca", "~> 0.17", require: false
 end
 
 group :development do
